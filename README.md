@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Léo
 
 **Data Scientist** based in **Bordeaux, France** (open to relocation), looking for a **Data Scientist** role.
-I recently graduated from a **Master's in Applied Mathematics · AI & Data Science** at *La Rochelle University* (Mention Bien).
+I recently graduated from a **Master's in Applied Mathematics · AI & Data Science** at *La Rochelle University*.
 
 🌐 **Portfolio: [leo-royer.fr](https://leo-royer.fr)** (projects, live demos and an AI assistant that answers questions about my background)
 
