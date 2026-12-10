@@ -29,7 +29,7 @@ I turn data into concrete decisions, close to the business teams who use them. M
 
 | App | What it does | Stack |
 |---|---|---|
-| [**Grade It**](https://leo-royer.fr/projets#grade-it) | AI-assisted grading of handwritten exam papers: reads the marking scheme, transcribes and grades each paper, class statistics | Gemini · pdf.js · Supabase |
+| [**Grade It**](https://leo-royer.fr/projets#grade-it) | AI-assisted grading of handwritten exam papers: reads the marking scheme, transcribes and grades each paper, class statistics | pdf.js · Supabase |
 | [**BeeFlow**](https://leo-royer.fr/beeflow?demo) | Project tracking with alerts, Gantt chart and team workload, indicators chosen through a data science simulation | JavaScript · Supabase · Python |
 | [**Matrice**](https://leo-royer.fr/matrice?demo) | Endurance training profile from Garmin data, training log with weather, race planner | TypeScript · Open-Meteo |
 | [**Supporte ton coureur**](https://leo-royer.fr/supporte-ton-coureur) | Finds the best spots to cheer a runner along a race from its GPX file | OpenStreetMap · Leaflet |
